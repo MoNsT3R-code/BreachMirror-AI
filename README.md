@@ -380,7 +380,8 @@ Single-key shortcuts are ignored while typing or while a dialog is open.
 
 ## 📄 License
 
-No license has been chosen for this repository yet.
+MIT Licensed
+
 ## Consent-based endpoint monitoring
 
 BreachMirror supports opt-in endpoint enrollment without collecting Wi-Fi,
